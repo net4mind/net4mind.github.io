@@ -18,7 +18,7 @@ if not errorlevel 1 (
   exit /b 1
 )
 type "%TEMP%\ss_staged.txt" >> "%LOG%"
-%GIT% commit -m "Stepping Stones support and privacy page" >> "%LOG%" 2>&1
+%GIT% commit -m "Update support and privacy pages" >> "%LOG%" 2>&1
 %GIT% push -u origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
   echo PUSH FAILED >> "%LOG%"
